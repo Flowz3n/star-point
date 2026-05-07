@@ -1,0 +1,52 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #0d1117; color: #c9d1d9; }
+header { background-color: #161b22; padding: 20px; text-align: center; border-bottom: 1px solid #30363d; }
+h1 { color: #fde400; }
+.controls { display: flex; justify-content: center; gap: 15px; padding: 20px; flex-wrap: wrap; }
+input, select { padding: 10px; border-radius: 5px; border: 1px solid #30363d; background-color: #0d1117; color: #c9d1d9; outline: none; }
+input:focus, select:focus { border-color: #fcd600; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding: 20px; max-width: 1400px; margin: 0 auto; }
+.card { background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; overflow: hidden; transition: transform 0.2s; display: flex; flex-direction: column; }
+.card:hover { transform: translateY(-5px); border-color: #58a6ff; }
+.card img { width: 100%; height: 400px; object-fit: cover; }
+.card-content { padding: 15px; display: flex; flex-direction: column; flex-grow: 1; }
+.card-title { font-size: 1.2rem; margin-bottom: 10px; color: #ffffff; }
+.card-info { font-size: 0.9rem; color: #8b949e; margin-bottom: 10px; }
+.card-desc { font-size: 0.85rem; line-height: 1.4; flex-grow: 1; }
+.rating { display: inline-block; background-color: #da0b0b; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; margin-top: 10px; align-self: flex-start; }
+footer { background-color: #140101; padding: 60px 5% 30px; display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 0.85rem; color: #fffafa; }
+        .footer-links { display: flex; gap: 40px; margin-bottom: 40px; text-transform: uppercase; font-weight: bold; }
+        /* --- Фон для шапки сайта (где лежит h1) --- */
+header {
+    /* Укажи путь к картинке. Можно использовать ссылку из интернета или локальный файл */
+    background-image: url('image/космос.jpg'); 
+    
+    /* Эти свойства нужны, чтобы картинка смотрелась красиво */
+    background-size: cover; /* Растягивает картинку, чтобы она заполнила весь блок */
+    background-position: center; /* Центрирует картинку */
+    background-repeat: no-repeat; /* Запрещает картинке повторяться как плитка */
+    
+    /* Настраиваем текст и отступы поверх картинки */
+    padding: 60px 20px; /* Увеличиваем шапку в высоту */
+    text-align: center; /* Центрируем h1 */
+}
+
+/* Настраиваем сам h1, чтобы он хорошо читался на фоне */
+header h1 {
+    color: #ffffff; /* Белый цвет текста */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8); /* Темная тень для текста, чтобы не сливался с фоном */
+    margin: 0;
+}
+
+/* --- Фон для подвала (footer) --- */
+footer {
+    background-image: url('image/космос.jpg'); /* Путь к картинке для футера */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    padding: 40px 20px;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}

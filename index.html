@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mass Effect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Star-point</h1>
+    </header>
+    <main>
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Поиск по названию...">
+            <select id="genreFilter">
+                <option value="Все жанры">Все жанры</option>
+                <option value="Космо-опера">Космо-опера</option>
+                <option value="Фантастика">Фантастика</option>
+                <option value="Приключения">Приключения</option>
+                <option value="Боевик">Боевик</option>
+            </select>
+        </section>
+        <section id="movies-grid" class="grid-container"></section>
+    </main>
+    <footer>
+        <p>© 2026 Spacefilm.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
